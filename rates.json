@@ -1,7 +1,7 @@
 {
   "source": "Riksbanken API via GitHub Actions. Övriga valutor använder manuella/sparade standardvärden.",
   "date": "2025-12-30 / 2026-12-30",
-  "updatedAt": "2026-12-31T22:46:55.266Z",
+  "updatedAt": "2027-01-01T22:50:52.848Z",
   "rates": {
     "EUR": 11.2325,
     "DKK": 1.50251,
